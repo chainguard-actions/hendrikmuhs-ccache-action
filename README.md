@@ -16,6 +16,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.2.25 | [`v1.2.25`](https://github.com/chainguard-actions/hendrikmuhs-ccache-action/tree/v1.2.25) | [`dbeefd7`](https://github.com/hendrikmuhs/ccache-action/commit/dbeefd73e8e2ffc1bbc412570072735eb4db3607) | [`HARDENING.md`](https://github.com/chainguard-actions/hendrikmuhs-ccache-action/blob/v1.2.25/HARDENING.md) |
 | v1.2.26 | [`v1.2.26`](https://github.com/chainguard-actions/hendrikmuhs-ccache-action/tree/v1.2.26) | [`e91f318`](https://github.com/hendrikmuhs/ccache-action/commit/e91f31892a1d1b8c44424b1a94c0b7f52d337168) | [`HARDENING.md`](https://github.com/chainguard-actions/hendrikmuhs-ccache-action/blob/v1.2.26/HARDENING.md) |
 | v1.2.27 | [`v1.2.27`](https://github.com/chainguard-actions/hendrikmuhs-ccache-action/tree/v1.2.27) | [`c8eb9d1`](https://github.com/hendrikmuhs/ccache-action/commit/c8eb9d11a6190c4bad1cf7dbe822b648672895ae) | [`HARDENING.md`](https://github.com/chainguard-actions/hendrikmuhs-ccache-action/blob/v1.2.27/HARDENING.md) |
+| v1.2.28 | [`v1.2.28`](https://github.com/chainguard-actions/hendrikmuhs-ccache-action/tree/v1.2.28) | [`d13549f`](https://github.com/hendrikmuhs/ccache-action/commit/d13549f86cd58e3d99fb3f66158fef93990948af) | [`HARDENING.md`](https://github.com/chainguard-actions/hendrikmuhs-ccache-action/blob/v1.2.28/HARDENING.md) |
 
 ## Privacy
 
